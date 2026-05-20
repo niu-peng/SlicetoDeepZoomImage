@@ -1,0 +1,81 @@
+@import './base.css';
+
+:root {
+  --app-bg: #f7faf8;
+  --app-surface: #ffffff;
+  --app-ink: #0d0d0d;
+  --app-ink-soft: #2c2c2c;
+  --app-muted: #5c6462;
+  --app-muted-soft: #77817d;
+  --app-accent: #18e299;
+  --app-accent-deep: #0f8f5f;
+  --app-border: rgba(13, 13, 13, 0.07);
+  --app-shadow: 0 20px 60px rgba(13, 13, 13, 0.05);
+  --app-font-sans: Inter, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --app-font-mono: 'SFMono-Regular', 'SF Mono', 'Roboto Mono', Consolas, monospace;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--app-ink);
+  background:
+    radial-gradient(circle at top left, rgba(24, 226, 153, 0.2), rgba(24, 226, 153, 0) 32%),
+    linear-gradient(180deg, #ffffff 0%, var(--app-bg) 100%);
+  font-family: var(--app-font-sans);
+  overflow-x: hidden;
+  user-select: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+.versions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid rgba(13, 13, 13, 0.08);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 8px 20px rgba(13, 13, 13, 0.04);
+  font-family: var(--app-font-mono);
+  color: var(--app-ink-soft);
+}
+
+.versions li {
+  padding: 10px 14px;
+  font-size: 0.74rem;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-right: 1px solid rgba(13, 13, 13, 0.08);
+}
+
+.versions li:last-child {
+  border-right: none;
+}
+
+@media (max-width: 720px) {
+  .versions {
+    flex-wrap: wrap;
+    border-radius: 20px;
+  }
+
+  .versions li {
+    border-right: none;
+  }
+}
